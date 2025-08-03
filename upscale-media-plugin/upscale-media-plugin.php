@@ -44,7 +44,6 @@ function pj_upscale_shortcode()
                 ->resize(Resize::pad()->width(600)->height(600)->background(Background::predominant()));
 
             $output .= "<p><strong>Uploaded:</strong> {$file_name}</p>";
-            $output .= "<p><strong>Colors:</strong> " . json_encode($assetDetails['colors']) . "</p>";
             $output .= "<p><strong>Transformed Image:</strong><br>{$imgtag}</p>";
 
         } catch (Exception $e) {
